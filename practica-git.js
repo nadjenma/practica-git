@@ -11,5 +11,18 @@ function numeroMayor(lista) {
     return total;
 }
 
-let resultado = numeroMayor(numeros);
-console.log(resultado);
+let resultado1 = numeroMayor(numeros);
+console.log(resultado1);
+
+function numeroMenor(lista) {
+    let total = lista[0];
+    for (let cadaNumero of lista) {
+        if (cadaNumero < total) {
+            total = cadaNumero;
+        }
+    }
+    return total;
+}
+
+let resultado2 = numeroMenor(numeros);
+console.log(resultado2);
